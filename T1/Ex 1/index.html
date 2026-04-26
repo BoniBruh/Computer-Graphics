@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RGB to CMYK & CMYK to RGB Converter</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>RGB to CMYK Converter</h1>
+        <div>
+            <label for="red">Red:</label>
+            <input type="number" id="red" min="0" max="255">
+        </div>
+        <div>
+            <label for="green">Green:</label>
+            <input type="number" id="green" min="0" max="255">
+        </div>
+        <div>
+            <label for="blue">Blue:</label>
+            <input type="number" id="blue" min="0" max="255">
+        </div>
+        <button onclick="convertRGBtoCMYK()">Convert to CMYK</button>
+        <div id="rgbToCmykResult"></div>
+    </div>
+
+    <div class="container">
+        <h1>CMYK to RGB Converter</h1>
+        <div>
+            <label for="cyan">Cyan (%):</label>
+            <input type="number" id="cyan" min="0" max="100">
+        </div>
+        <div>
+            <label for="magenta">Magenta (%):</label>
+            <input type="number" id="magenta" min="0" max="100">
+        </div>
+        <div>
+            <label for="yellow">Yellow (%):</label>
+            <input type="number" id="yellow" min="0" max="100">
+        </div>
+        <div>
+            <label for="black">Black (%):</label>
+            <input type="number" id="black" min="0" max="100">
+        </div>
+        <button onclick="convertCMYKtoRGB()">Convert to RGB</button>
+        <div id="cmykToRgbResult"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
